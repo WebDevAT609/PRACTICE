@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+</head>
+
+<body>
+
+
+
+    <script>
+
+                    /* 
+                      Question 1 -- 
+                                     get user to input a number using prompt("Enter a number")
+                                     Check if the number is a multiple of 5 or not.
+                                                                        */
+
+        let num = prompt("Enter a number")
+        console.log(num)
+        if (num % 5 === 0) {
+            console.log(`${num} is multiple of 5`)
+        } else {
+            console.log(`${num} is not multiple of 5`)
+        }
+
+        console.log(`---------------------------------------------`)
+
+                   /*
+                    Question 2 --
+                                   Write a code which can give grades 
+                                   to student according to their marks
+                                                       */
+        let marks = 90;
+        let grade;
+        
+        if (marks >= 90 && marks <= 100) {
+            grade = "A"
+        }
+        else if (marks >= 70 && marks <= 89) {
+            grade = "B"
+        }
+        else if (marks >= 50 && marks <= 69) {
+            grade = "C"
+        }
+        else if (marks >= 20 && marks <= 49) {
+            grade = "D"
+        }
+        else {
+            grade = "F"
+        }
+        console.log(marks, grade)
+
+    </script>
+</body>
+
+</html>
